@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Portal - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome, <span id="facultyName"></span></h1>
+        <p>Select a student to update their marks and attendance:</p>
+        <select id="studentSelect"></select>
+        <div id="studentData" style="display: none;">
+            <h2>Update Marks</h2>
+            <table id="facultyMarksTable">
+                <!-- Marks table will be populated by JS -->
+            </table>
+            <h2>Update Attendance</h2>
+            <table id="facultyAttendanceTable">
+                <!-- Attendance table will be populated by JS -->
+            </table>
+        </div>
+        <a href="index.html">Logout</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
